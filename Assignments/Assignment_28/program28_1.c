@@ -1,6 +1,16 @@
 #include<stdio.h>
 #include<stdlib.h>
 
+//---------------------------------------------------------------------------------
+//
+//  Function name   :   Difference
+//  Input           :   Integer, Integer
+//  Output          :   None
+//  Description     :   Perform display difference between even and odd number
+//  Date            :   29/11/2026
+//  Author          :   Sanika Sunil Jitkar
+//
+//---------------------------------------------------------------------------------
 
 int Difference(int Arr[],int iLength)
 {

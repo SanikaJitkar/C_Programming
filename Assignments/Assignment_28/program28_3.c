@@ -1,6 +1,17 @@
 #include<stdio.h>
 #include<stdlib.h>
 
+//---------------------------------------------------------------------------------
+//
+//  Function name   :   Display
+//  Input           :   Integer, Integer
+//  Output          :   None
+//  Description     :   Perform display number divisible by 2 & 5
+//  Date            :   29/11/2026
+//  Author          :   Sanika Sunil Jitkar
+//
+//---------------------------------------------------------------------------------
+
 void Display(int Arr[],int iLength)
 {
     int iCnt = 0;
